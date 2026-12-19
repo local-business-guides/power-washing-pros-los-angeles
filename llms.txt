@@ -21,8 +21,8 @@
 - Window cleaning service
 
 ## Guides
-- [Pressure Washing Los Angeles for Homes and Businesses](https://local-business-guides.github.io/power-washing-pros-los-angeles/pressure-washing-los-angeles/): Pressure Washing Los Angeles helps refresh home and business exteriors. Serving Los Angeles, CA, call Power Washing Pros today to request a quote.
 - [Pressure Washing Near Me in Los Angeles](https://local-business-guides.github.io/power-washing-pros-los-angeles/pressure-washing-near-me/): Pressure Washing Near Me helps tackle exterior buildup with care. Power Washing Pros serves Los Angeles, CA; call today to request a quote for your property.
+- [Pressure Washing Los Angeles for Homes and Businesses](https://local-business-guides.github.io/power-washing-pros-los-angeles/pressure-washing-los-angeles/): Pressure Washing Los Angeles helps refresh home and business exteriors. Serving Los Angeles, CA, call Power Washing Pros today to request a quote.
 - [Pressure Washing in Los Angeles for Homes and Businesses](https://local-business-guides.github.io/power-washing-pros-los-angeles/pressure-washing-in-los-angeles/): Pressure washing in Los Angeles can refresh suitable exterior surfaces. Ask Power Washing Pros about a careful, property-specific cleaning plan today.
 - [How to Choose the Best Pressure Washing in Los Angeles](https://local-business-guides.github.io/power-washing-pros-los-angeles/best-pressure-washing/): Find the best pressure washing for your Los Angeles property with surface-aware service from Power Washing Pros. Call today to discuss your cleaning needs.
 - [Local Pressure Washing in Los Angeles](https://local-business-guides.github.io/power-washing-pros-los-angeles/local-pressure-washing/): Local pressure washing in Los Angeles helps refresh exterior surfaces. Call Power Washing Pros to discuss your property and request a quote.
@@ -31,6 +31,9 @@
 - [Affordable Pressure Washing in Los Angeles](https://local-business-guides.github.io/power-washing-pros-los-angeles/affordable-pressure-washing/): Plan affordable pressure washing in Los Angeles with a clear scope and sensible priorities; call Power Washing Pros to request a quote for your property.
 - [Affordable Pressure Washing Los Angeles Homeowners Can Plan For](https://local-business-guides.github.io/power-washing-pros-los-angeles/affordable-pressure-washing-los-angeles/): Affordable pressure washing Los Angeles homeowners can plan around, with clear pricing and careful exterior care. Contact Power Washing Pros to request a quot
 
+## Newsroom
+- [Los Angeles Owners Get Practical Help Finding Pressure Washing Services](https://local-business-guides.github.io/power-washing-pros-los-angeles/news/2026-12-19-los-angeles-owners-get-practical-help-finding/): Power Washing Pros has published a local guide, podcast episode and SoundCloud audio version for property owners considering exterior cleaning. (2026-12-19)
+
 ## Pages
 - [Pressure Washing in Los Angeles, California](https://local-business-guides.github.io/power-washing-pros-los-angeles/): Keep your property's exterior looking cared for with pressure washing and maintenance for homes and businesses across Los Angeles. Call +1818-862-5204.
 - [About Power Washing Pros](https://local-business-guides.github.io/power-washing-pros-los-angeles/about/): About Power Washing Pros, Los Angeles.
@@ -38,3 +41,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/power-washing-pros-los-angeles/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/power-washing-pros-los-angeles/news/rss.xml)
